@@ -1,0 +1,9 @@
+
+{
+  "name": "JTDS Internship Portal",
+  "description": "A high-performance internship management system for students, mentors, and administrators featuring AI-powered career coaching and automated feedback.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
